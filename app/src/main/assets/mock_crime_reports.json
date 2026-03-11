@@ -1,0 +1,33 @@
+[
+  {
+    "latitude": 28.6139,
+    "longitude": 77.2090,
+    "severity": 3,
+    "category": "Street Harassment",
+    "title": "Repeated eve teasing",
+    "description": "Multiple public reports filed near Connaught Place",
+    "reportedAt": 1698777600000,
+    "source": "community"
+  },
+  {
+    "latitude": 28.5355,
+    "longitude": 77.3910,
+    "severity": 2,
+    "category": "Mugging",
+    "title": "Phone snatching hotspot",
+    "description": "Late night snatching incidents reported in last week",
+    "reportedAt": 1699382400000,
+    "source": "police"
+  },
+  {
+    "latitude": 28.4595,
+    "longitude": 77.0266,
+    "severity": 1,
+    "category": "Suspicious Group",
+    "title": "Group following commuters",
+    "description": "Residents flagged suspicious activity near metro exit",
+    "reportedAt": 1699987200000,
+    "source": "community"
+  }
+]
+
